@@ -1,0 +1,459 @@
+{
+  "id": "babymonster-choom",
+  "title": "CHOOM",
+  "titleTranslation": "舞動",
+  "artist": "BABYMONSTER",
+  "language": "ko",
+  "cover": "covers/babymonster-choom.jpg",
+  "lyricsFile": "lyrics/babymonster-choom.json",
+
+  "vocabulary": [
+    {
+      "word": "지금",
+      "reading": "ji-geum",
+      "meaning": "現在",
+      "partOfSpeech": "副詞"
+    },
+    {
+      "word": "이 순간",
+      "reading": "i sun-gan",
+      "meaning": "這個瞬間",
+      "partOfSpeech": "名詞"
+    },
+    {
+      "word": "춤",
+      "reading": "chum",
+      "meaning": "舞蹈／跳舞",
+      "partOfSpeech": "名詞"
+    },
+    {
+      "word": "리듬",
+      "reading": "ri-deum",
+      "meaning": "節奏、律動",
+      "partOfSpeech": "名詞"
+    },
+    {
+      "word": "삼켜 보자",
+      "reading": "sam-kyeo bo-ja",
+      "meaning": "試著吞噬（沉浸其中）",
+      "partOfSpeech": "動詞"
+    },
+    {
+      "word": "취해 보자",
+      "reading": "chwi-hae bo-ja",
+      "meaning": "試著沉醉",
+      "partOfSpeech": "動詞"
+    },
+    {
+      "word": "월 화 수 목 금 토",
+      "reading": "wol hwa su mok geum to",
+      "meaning": "週一到週六",
+      "partOfSpeech": "名詞"
+    },
+    {
+      "word": "모두 다 함께",
+      "reading": "mo-du da ham-kke",
+      "meaning": "大家一起",
+      "partOfSpeech": "副詞"
+    },
+    {
+      "word": "보여주마",
+      "reading": "bo-yeo-ju-ma",
+      "meaning": "我來展示給你看",
+      "partOfSpeech": "動詞"
+    },
+    {
+      "word": "나의",
+      "reading": "na-eui",
+      "meaning": "我的",
+      "partOfSpeech": "代詞"
+    },
+    {
+      "word": "이 구역",
+      "reading": "i gu-yeok",
+      "meaning": "這個地盤／這個區域",
+      "partOfSpeech": "名詞"
+    },
+    {
+      "word": "어둠이 짙게 내리고",
+      "reading": "eo-dum-i jit-ge nae-ri-go",
+      "meaning": "黑暗深深降臨",
+      "partOfSpeech": "動詞句"
+    },
+    {
+      "word": "너와 나의 시간",
+      "reading": "neo-wa na-eui si-gan",
+      "meaning": "你和我的時間",
+      "partOfSpeech": "名詞句"
+    },
+    {
+      "word": "찍 소리 못하는",
+      "reading": "jjik so-ri mot-ha-neun",
+      "meaning": "連聲音都發不出（被震驚到說不出話）",
+      "partOfSpeech": "慣用語"
+    }
+  ],
+
+  "lines": [
+    {
+      "time": 0,
+      "original": "One, two, heat is on",
+      "translation": "一、二，熱度已燃起",
+      "highlighted": []
+    },
+    {
+      "time": 3,
+      "original": "Own it, burn it, kick it, flip that",
+      "translation": "佔有它、燃燒它、踢出去、翻轉它",
+      "highlighted": []
+    },
+    {
+      "time": 6,
+      "original": "Three, four, BABYMON",
+      "translation": "三、四，BABYMON",
+      "highlighted": []
+    },
+    {
+      "time": 8,
+      "original": "We gon' get this party started",
+      "translation": "我們要讓這派對開始燃燒",
+      "highlighted": []
+    },
+    {
+      "time": 12,
+      "original": "One, two, heat is on",
+      "translation": "一、二，熱度已燃起",
+      "highlighted": []
+    },
+    {
+      "time": 15,
+      "original": "Own it, burn it, kick it, flip that",
+      "translation": "佔有它、燃燒它、踢出去、翻轉它",
+      "highlighted": []
+    },
+    {
+      "time": 18,
+      "original": "Three, four, BABYMON",
+      "translation": "三、四，BABYMON",
+      "highlighted": []
+    },
+    {
+      "time": 20,
+      "original": "We gon' get this party started",
+      "translation": "我們要讓這派對開始燃燒",
+      "highlighted": []
+    },
+    {
+      "time": 24,
+      "original": "Walk in, stomping like we own the place",
+      "translation": "走進來，踩著步伐像這裡是我們的地盤",
+      "highlighted": []
+    },
+    {
+      "time": 28,
+      "original": "Trust me, I'm not just a pretty face",
+      "translation": "相信我，我不只是個漂亮的臉蛋",
+      "highlighted": []
+    },
+    {
+      "time": 32,
+      "original": "Yeah, I know we're seven but we ate",
+      "translation": "對，我們是七人組，但我們全力以赴",
+      "highlighted": []
+    },
+    {
+      "time": 35,
+      "original": "We gon' get this party started",
+      "translation": "我們要讓這派對開始燃燒",
+      "highlighted": []
+    },
+    {
+      "time": 37,
+      "original": "Know we got the style, we got the taste",
+      "translation": "你知道我們有風格，我們有品味",
+      "highlighted": []
+    },
+    {
+      "time": 41,
+      "original": "Sweet and sour lemons, lemonade",
+      "translation": "酸甜的檸檬，檸檬水",
+      "highlighted": []
+    },
+    {
+      "time": 45,
+      "original": "Yeah, I know we're seven but we ate",
+      "translation": "對，我們是七人組，但我們全力以赴",
+      "highlighted": []
+    },
+    {
+      "time": 48,
+      "original": "Better run that, run that",
+      "translation": "最好跑快點",
+      "highlighted": []
+    },
+    {
+      "time": 52,
+      "original": "Oh my, oh my, my 지금 이 순간",
+      "translation": "Oh my，oh my，就在此刻這個瞬間",
+      "highlighted": ["지금", "이 순간"]
+    },
+    {
+      "time": 56,
+      "original": "Oh my, oh my, my Let it hypnotize",
+      "translation": "Oh my，oh my，讓它催眠你",
+      "highlighted": []
+    },
+    {
+      "time": 60,
+      "original": "Loosen up, watch me set the mood",
+      "translation": "放鬆一點，看我如何帶動氣氛",
+      "highlighted": []
+    },
+    {
+      "time": 64,
+      "original": "Burn it up, do it like I do",
+      "translation": "燃燒起來，像我一樣做",
+      "highlighted": []
+    },
+    {
+      "time": 67,
+      "original": "Lose your m-m-mind Play the music",
+      "translation": "放開你的理智，讓音樂響起",
+      "highlighted": []
+    },
+    {
+      "time": 72,
+      "original": "Let's 춤 리듬을 삼켜 보자 춤",
+      "translation": "來吧，舞動，試著沉浸在節奏裡，춤",
+      "highlighted": ["춤", "리듬", "삼켜 보자"]
+    },
+    {
+      "time": 76,
+      "original": "We turn it up, let's party",
+      "translation": "我們調高音量，來派對吧",
+      "highlighted": []
+    },
+    {
+      "time": 79,
+      "original": "월, 화, 수, 목, 금, 토 모두 다 함께 취해 보자 춤",
+      "translation": "週一到週六，大家一起來沉醉，跳舞",
+      "highlighted": ["월, 화, 수, 목, 금, 토", "모두 다 함께", "취해 보자", "춤"]
+    },
+    {
+      "time": 86,
+      "original": "춤, 춤, 춤, 춤, 춤",
+      "translation": "舞、舞、舞、舞、舞",
+      "highlighted": ["춤"]
+    },
+    {
+      "time": 90,
+      "original": "We wanna ride this vibe",
+      "translation": "我們想要乘著這股氛圍",
+      "highlighted": []
+    },
+    {
+      "time": 93,
+      "original": "Get out the way like, \"Vroom, vroom\"",
+      "translation": "讓開，像「嗡嗡」聲一樣",
+      "highlighted": []
+    },
+    {
+      "time": 97,
+      "original": "We only got tonight",
+      "translation": "我們只有今晚",
+      "highlighted": []
+    },
+    {
+      "time": 100,
+      "original": "You better dance like, \"춤, 춤\"",
+      "translation": "你最好像「춤, 춤」一樣跳舞",
+      "highlighted": ["춤"]
+    },
+    {
+      "time": 104,
+      "original": "Da-da-dun, da-da-da-da",
+      "translation": "Da-da-dun, da-da-da-da",
+      "highlighted": []
+    },
+    {
+      "time": 109,
+      "original": "Baby, check my style",
+      "translation": "Baby，看看我的風格",
+      "highlighted": []
+    },
+    {
+      "time": 112,
+      "original": "Check me out, this that bling blow",
+      "translation": "看看我，這就是那閃耀的風采",
+      "highlighted": []
+    },
+    {
+      "time": 116,
+      "original": "Can't stop now Gotta keep it neat like that, bow down",
+      "translation": "現在停不下來，要保持這樣的整齊，臣服吧",
+      "highlighted": []
+    },
+    {
+      "time": 121,
+      "original": "보여주마 나의 춤, 춤, 춤",
+      "translation": "讓我展示給你看，我的舞、舞、舞",
+      "highlighted": ["보여주마", "나의", "춤"]
+    },
+    {
+      "time": 126,
+      "original": "ASA be killing it, killing it, whoa",
+      "translation": "ASA 超厲害，超厲害，哇",
+      "highlighted": []
+    },
+    {
+      "time": 130,
+      "original": "We don't stop, top billing it, billing the show",
+      "translation": "我們不停下，站在演出最頂端",
+      "highlighted": []
+    },
+    {
+      "time": 134,
+      "original": "Big flex, ain't no up next",
+      "translation": "超強氣場，沒有人能跟上",
+      "highlighted": []
+    },
+    {
+      "time": 137,
+      "original": "모두가 찍 소리 못하는 groove",
+      "translation": "讓所有人都說不出話的 groove",
+      "highlighted": ["모두가", "찍 소리 못하는"]
+    },
+    {
+      "time": 141,
+      "original": "Like, \"Yes, I'm the empress\"",
+      "translation": "就像，「是的，我是女皇」",
+      "highlighted": []
+    },
+    {
+      "time": 144,
+      "original": "이 구역에 난 I'm a monster queen",
+      "translation": "在這個地盤，我是怪物女王",
+      "highlighted": ["이 구역"]
+    },
+    {
+      "time": 148,
+      "original": "Oh my, oh my, my 지금 이 순간",
+      "translation": "Oh my，oh my，就在此刻這個瞬間",
+      "highlighted": ["지금", "이 순간"]
+    },
+    {
+      "time": 152,
+      "original": "Oh my, oh my, my Let it hypnotize",
+      "translation": "Oh my，oh my，讓它催眠你",
+      "highlighted": []
+    },
+    {
+      "time": 156,
+      "original": "Loosen up, watch me set the mood",
+      "translation": "放鬆一點，看我如何帶動氣氛",
+      "highlighted": []
+    },
+    {
+      "time": 160,
+      "original": "Burn it up, do it like I do",
+      "translation": "燃燒起來，像我一樣做",
+      "highlighted": []
+    },
+    {
+      "time": 163,
+      "original": "Lose your mi-mi-mind Play the music",
+      "translation": "放開你的理智，讓音樂響起",
+      "highlighted": []
+    },
+    {
+      "time": 168,
+      "original": "Let's 춤 리듬을 삼켜 보자 춤",
+      "translation": "來吧，舞動，試著沉浸在節奏裡，춤",
+      "highlighted": ["춤", "리듬", "삼켜 보자"]
+    },
+    {
+      "time": 172,
+      "original": "We turn it up, let's party",
+      "translation": "我們調高音量，來派對吧",
+      "highlighted": []
+    },
+    {
+      "time": 175,
+      "original": "월, 화, 수, 목, 금, 토 모두 다 함께 취해 보자 춤",
+      "translation": "週一到週六，大家一起來沉醉，跳舞",
+      "highlighted": ["월, 화, 수, 목, 금, 토", "모두 다 함께", "취해 보자", "춤"]
+    },
+    {
+      "time": 182,
+      "original": "춤, 춤, 춤, 춤, 춤",
+      "translation": "舞、舞、舞、舞、舞",
+      "highlighted": ["춤"]
+    },
+    {
+      "time": 186,
+      "original": "We wanna ride this vibe",
+      "translation": "我們想要乘著這股氛圍",
+      "highlighted": []
+    },
+    {
+      "time": 189,
+      "original": "Get out the way like, \"Vroom, vroom\"",
+      "translation": "讓開，像「嗡嗡」聲一樣",
+      "highlighted": []
+    },
+    {
+      "time": 193,
+      "original": "We only got tonight",
+      "translation": "我們只有今晚",
+      "highlighted": []
+    },
+    {
+      "time": 196,
+      "original": "You better dance like, \"춤, 춤\"",
+      "translation": "你最好像「춤, 춤」一樣跳舞",
+      "highlighted": ["춤"]
+    },
+    {
+      "time": 200,
+      "original": "어둠이 짙게 내리고 이제 monster party",
+      "translation": "黑暗深深降臨，現在是怪物派對",
+      "highlighted": ["어둠이 짙게 내리고"]
+    },
+    {
+      "time": 205,
+      "original": "No time to waste, let's celebrate",
+      "translation": "沒時間浪費，讓我們慶祝",
+      "highlighted": []
+    },
+    {
+      "time": 209,
+      "original": "Baby, 너와 나의 시간 춤, 춤, 춤, 춤",
+      "translation": "Baby，你和我的時間，舞、舞、舞、舞",
+      "highlighted": ["너와 나의 시간", "춤"]
+    },
+    {
+      "time": 215,
+      "original": "That's right Everybody, everybody make some room, 춤",
+      "translation": "就是這樣，大家，大家讓出空間，춤",
+      "highlighted": ["춤"]
+    },
+    {
+      "time": 220,
+      "original": "춤, 춤, 춤, 춤, 춤",
+      "translation": "舞、舞、舞、舞、舞",
+      "highlighted": ["춤"]
+    },
+    {
+      "time": 224,
+      "original": "That's right Everybody, everybody make some room, 춤",
+      "translation": "就是這樣，大家，大家讓出空間，춤",
+      "highlighted": ["춤"]
+    },
+    {
+      "time": 229,
+      "original": "춤, 춤, 춤, 춤, 춤",
+      "translation": "舞、舞、舞、舞、舞",
+      "highlighted": ["춤"]
+    }
+  ]
+}

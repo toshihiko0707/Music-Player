@@ -1,0 +1,15 @@
+[
+  {
+    "id": "babymonster-choom",
+    "title": "CHOOM",
+    "titleTranslation": "舞動",
+    "artist": "BABYMONSTER",
+    "language": "ko",
+
+    "cover": "covers/babymonster-choom.jpg",
+
+    "audio": "mp3/babymonster-choom.mp3",
+
+    "lyricsFile": "lyrics/babymonster-choom.json"
+  }
+]
